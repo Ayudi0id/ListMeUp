@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Users\Ayudi\Documents\NetBeansProjects\ListMeUp\dist\ListMeUp.jar</jar>
+  <outfile>ListMeUp.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon>D:\Download\clipboard-1719736_1280.ico</icon>
+  <classPath>
+    <mainClass>listmeup.Main</mainClass>
+    <cp>ListMeUp.jar </cp>
+    <cp>lib/AbsoluteLayout.jar</cp>
+    <cp>lib/gson-2.13.2.jar</cp>
+  </classPath>
+  <jre>
+    <path>%JAVA_HOME%;%PATH%</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>false</requires64Bit>
+    <minVersion>1.8.0</minVersion>
+    <maxVersion></maxVersion>
+    <opt>-Dfile.encoding=UTF-8</opt>
+  </jre>
+  <versionInfo>
+    <fileVersion>1.0.0.0</fileVersion>
+    <txtFileVersion>1.0.0.0</txtFileVersion>
+    <fileDescription>ListMeUp - Task Reminder</fileDescription>
+    <copyright>© 2026 TPLE003 KELOMPOK 10</copyright>
+    <productVersion>1.0.0.0</productVersion>
+    <txtProductVersion>1.0.0.0</txtProductVersion>
+    <productName>ListMeUp</productName>
+    <companyName>TPLE003 KELOMPOK 10</companyName>
+    <internalName>ListMeUp</internalName>
+    <originalFilename>ListMeUp.exe</originalFilename>
+    <trademarks></trademarks>
+    <language>ENGLISH_US</language>
+  </versionInfo>
+</launch4jConfig>
